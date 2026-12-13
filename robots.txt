@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samoyama27-oss.github.io/sitemap.xml
